@@ -1,0 +1,1 @@
+Follow root AGENTS.md. Local-first testing, batch pushes, avoid redundant CI and paid usage, use isolated branches and preserve safety and release checks. Never expose private code or change billing. Report tests and blockers.
